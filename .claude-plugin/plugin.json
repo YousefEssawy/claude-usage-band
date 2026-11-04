@@ -1,0 +1,8 @@
+{
+  "name": "usage-band",
+  "version": "0.2.0",
+  "description": "Band above the prompt: context, 5-hour and weekly limits with pace, compactions, folder and branch, session time, prompts, cost, idle time and cache hit rate",
+  "author": { "name": "Yousef Essawy", "url": "https://github.com/YousefEssawy" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

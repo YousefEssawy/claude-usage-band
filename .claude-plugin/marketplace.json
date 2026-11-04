@@ -1,0 +1,6 @@
+{
+  "name": "claude-usage-band",
+  "description": "usage-band: a compact usage band above the Claude Code prompt",
+  "owner": { "name": "Yousef Essawy", "url": "https://github.com/YousefEssawy" },
+  "plugins": [{ "name": "usage-band", "source": "./", "description": "Context, 5-hour and weekly limits with pace, compactions, folder, branch and session stats above the prompt" }]
+}
